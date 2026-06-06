@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP - Manipulation du DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="titre-principal">Bienvenue sur la page TP</h1>
+
+    <div id="container">
+        <p>Paragraphe introductif hors bloc.</p>
+
+        <h2 id="section-ajoutee">Section ajoutee</h2>
+
+        <div id="bloc">
+            <span class="etiquette">Bloc principal</span>
+
+            <p class="para">Paragraphe A dans le bloc</p>
+            <p class="para">Paragraphe B dans le bloc</p>
+            <p class="para emphase">Paragraphe C dans le bloc (emphase)</p>
+        </div>
+
+        <div id="zone-ajout"></div>
+    </div>
+
+    <button id="btn-action">Cliquez ici</button>
+
+    <button id="btn-cacher">Cacher</button>
+    <button id="btn-afficher">Afficher</button>
+
+    <hr>
+
+    <input type="text" id="champ-texte" placeholder="Ajouter un élément">
+    <button id="btn-ajouter">Ajouter</button>
+
+    <ul id="ma-liste"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
